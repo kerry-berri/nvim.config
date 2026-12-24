@@ -8,6 +8,14 @@ return {
     },
   },
   opts = {
+    auto_open = "pi",
+    harnesses = { "claude", "codex", "opencode", "pi" },
+    commands = {
+      claude = { "lite", "claude" },
+      codex = { "lite", "codex" },
+      opencode = { "lite", "opencode" },
+      pi = { "lite", "pi" },
+    },
     args = { opencode = { "--auto" } },
   },
 }
